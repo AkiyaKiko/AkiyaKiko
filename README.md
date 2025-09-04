@@ -9,7 +9,7 @@
 
 🌟 **About Me**
 
-- 🔭 I’m currently working on: `Server-Probe`
+- 🔭 I’m currently working on: `Something Interesting`
 - 🌱 I’m currently learning: `Python`, `Javascript`, `Go`
 - 💬 Ask me about: `React`, `Node.js`, `TypeScript`
 - 📫 How to reach me: `sinchialveno@protonmail.com`
