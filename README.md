@@ -9,9 +9,9 @@
 
 🌟 **About Me**
 
-- 🔭 I’m currently working on: `Something Interesting`
-- 🌱 I’m currently learning: `Python`, `Javascript`, `Go`
-- 💬 Ask me about: `React`, `Node.js`, `TypeScript`
+- 🔭 I’m currently working on: `Frontend Development`
+- 🌱 I’m currently learning: `Python`, `TypeScript`, `Go`
+- 💬 Ask me about: `Vue.js`, `TypeScript`, `FastAPI`
 - 📫 How to reach me: `sinchialveno@protonmail.com`
 - ⚡ Fun fact: I love building side-projects with a cup of coffee ☕️
 
@@ -20,7 +20,7 @@
 🔧 **Languages and Tools**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,go,python,html,css,tailwind,git,github,vscode,linux&perline=8" />
+  <img src="https://skillicons.dev/icons?i=ts,react,vue,vite,pinia,electron,go,python,fastapi,mysql,nginx,tailwind,git,ubuntu,arch,docker&perline=8" />
 </p>
 
 ---
