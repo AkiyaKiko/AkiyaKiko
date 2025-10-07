@@ -1,9 +1,6 @@
-<h1 align="center">Hi 👋, I'm 秋谷キコ [AkiyaKiko]</h1>
-<h3 align="center">A passionate developer from 🌏</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&center=true&width=435&lines=Full-stack+Developer;Open+Source+Enthusiast;Lifelong+Learner+%F0%9F%93%9A" alt="Typing SVG" />
-</p>
+<h1 align="center">Hi there 👋, I'm <ruby>秋谷<rp>(</rp><rt>Akiya</rt><rp>)</rp></ruby> <ruby>キコ<rp>(</rp><rt>Kiko</rt><rp>)</rp></ruby></h1>
+<h3 align="center">💻 Full-stack Developer & Tech Enthusiast</h3>
+<p align="center">🌏 I speak 🇨🇳 Chinese • 🇬🇧 English • 🇯🇵 Japanese</p>
 
 ---
 
@@ -36,10 +33,11 @@
 
 💡 **Top Projects**
 
-| Project | Description | Stars |
-|--------|-------------|-------|
-| [🔥 Youtube Mini Player](https://github.com/AkiyaKiko/YouTubeMiniPlayer) | 🌟🌟🌟 |
-| [📦 E-hentai Auto Sign In](https://github.com/AkiyaKiko/EhentaiAutoSignIn) | 🚀🚀🚀 |
+| Project | Description |
+|--------|-------------|
+| [KProbe-Web](https://github.com/AkiyaKiko/KProbe-Web) | KProbe is a servers(clusters) Probe. KProbe-Web is only the frontend demo for the KProbe. |
+| [Youtube Mini Player](https://github.com/AkiyaKiko/YouTubeMiniPlayer) | This is a YouTube mini-Player script based on Tampermonkey when you are in video page with the focus on comments. |
+| [E-hentai Auto Sign In](https://github.com/AkiyaKiko/EhentaiAutoSignIn) | E-Hentai automatic sign-in supports Qinglong panel deployment and automatically earns Exp and Credits every day. |
 
 
 
