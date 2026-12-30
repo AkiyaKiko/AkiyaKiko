@@ -6,22 +6,22 @@
 > _Hmm, seems like you found someone interesting here._ :sunglasses:
 
 _**What I focus on**_  
-▸ `Frontend` | `Backend` | `Fullstack`
+-> `Frontend` | `Backend` | `Fullstack`
 
 _**Languages you can reach me in**_  
-▸ `Chinese` | `English` | `Japanese`
+-> `Chinese` | `English` | `Japanese`
 
 ---
 
 ### My Programming Languages
 
-▸ `Python` | `JavaScript` | `TypeScript` | `Go`
+-> `Python` | `JavaScript` | `TypeScript` | `Go`
 
 ---
 
 ### My Operating Systems
 
-▸ `Windows 11` | `Ubuntu` | `Arch Linux`
+-> `Windows 11` | `Ubuntu` | `Arch Linux`
 
 ---
 
