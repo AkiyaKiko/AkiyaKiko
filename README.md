@@ -29,5 +29,4 @@ _**Languages you can reach me in**_
 
 ---
 
-:sunglasses:  
-_**Coding is fun, but there's still a bunch of cool stuff in my life.**_
+:tea: _**Coding is fun, but there's still a bunch of cool stuff in my life.**_
